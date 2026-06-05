@@ -184,10 +184,11 @@
 }
 
 .legenda-figura {
-  text-align: left;
+  text-align: center;
   font-size: 14px;
   margin: 5px 0 0 0 !important;
   color: grey;
+  letter-spacing: 3px;
 }
 
 .legenda-figurada {
@@ -198,10 +199,11 @@
 }
 
 .foto-carro-amarelo {
-  text-align: left;
+  text-align: center;
   font-size: 14px;
   margin: 5px 0 0 0 !important;
   color: grey;
+  letter-spacing: 3px;
 }
 
 .amarelão {
@@ -288,5 +290,15 @@
   object-fit: cover;
 }
 
+img {
+  width: 100% !important;
+  height: auto;
+  object-fit: cover;
+  border-radius: 8px;
+}
 
+section{
+  margin-bottom: 40px;
+padding: 0 15px;
+}
 

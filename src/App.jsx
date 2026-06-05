@@ -21,26 +21,26 @@ const [fotoAtiva, setFotoAtiva] = useState(0);
     <>
     <li>
     <img src={Z}  alt="logoz"style={{width: '100%', maxHeigth: '300px' }}  />
-          <h3 className="legenda-figurada">emblema</h3>
-          <p> modelos exclusivamentes confortavéis, do jeitinho que você merece!</p>
+          <h3 className="legenda-figurada">    </h3>
+          <p> Modelos exclusivos projetados para quem exige o extraordinário.</p>
           </li>
 
         <div>
-          <h1> carros esportivos </h1> 
+          <h1> SUPERESPORTIVOS </h1> 
           <p>
-            conheça alguns dos carros mais estilosos e estravagantes.
+            Explore uma seleção de máquinas que desafiam os limites do design e da potência.
           </p>
         </div>
   <li>
     <img src={foto1preto} alt="Foto do carro" style={{width: '100%', maxWidth:'300px' }} />
-          <h2 className="legenda-figura">Figura 1</h2>
-          <p>Your questions, answered</p>
+          <h2 className="legenda-figura">    </h2>
+          <p>       </p>
           </li>
 
           <li>
     <img src={ foto2amarelo} alt="Foto3" style={{width: '100%', maxWidth:'300px' }} />
-          <h3 className="foto-carro-amarelo">Figura 1</h3>
-          <p>Your questions, answered</p>
+          <h3 className="foto-carro-amarelo">    </h3>
+          <p>         </p>
           </li>
 
 <li key="galeria-interativa">
