@@ -62,7 +62,7 @@ const [fotoAtiva, setFotoAtiva] = useState(0);
               {fotosdaterceirasecao.map((foto, index) => (
                 <button
                   key={index}
-                  onClick={() => setFotoativa(index)}
+                  onClick={() => setFotoAtiva(index)}
                   type="button"
                   className={`miniatura-botao ${ fotoAtiva === index ? 'ativo' : ''}`}
                   >
